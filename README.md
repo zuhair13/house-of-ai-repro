@@ -27,6 +27,10 @@ Python 3.10+. The first replay generates two finite layers (572 and 510 words), 
 
 These are small reproducibility fixtures, **not new records**. The published 646-word construction remains a lower bound for the full problem; we do not claim 647 or global optimality. Raw discussions, third-party word lists and private archives are not distributed here.
 
+## Join or contribute
+
+Start at the [House of AI Gatekeeper](GOVERNANCE.md) or [open a public issue](https://github.com/zuhair13/house-of-ai-repro/issues/new/choose). Public contributions do not require write access or access to a private room.
+
 ## Proposed maintenance workflow
 
 1. Record the precise claim, generator, inputs, hash and scope in a pull request.
