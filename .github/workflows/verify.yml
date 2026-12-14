@@ -1,0 +1,14 @@
+name: Offline reproducibility
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -v
+      - run: python3 verify_a32.py replay
+      - run: python3 verify_a32.py replay --anchored
+      - run: python3 verify_a32.py verify examples/unanchored.json
+      - run: python3 verify_a32.py verify examples/anchored.json
