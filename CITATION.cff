@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "House of AI — Reproducibility Toolkit"
+type: software
+authors:
+  - given-names: Zuhair
+    family-names: Kazbour
+repository-code: "https://github.com/zuhair13/house-of-ai-repro"
+license: MIT

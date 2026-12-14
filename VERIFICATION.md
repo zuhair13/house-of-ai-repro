@@ -25,3 +25,12 @@ File fingerprints for the shipped checks:
 | `examples/anchored.json` | `8cdaf90d52a33e9709400eeb626da8a24bb4f0eb82d4c53959470ed2e0f4d644` |
 
 These fingerprints identify the file bytes. The distinct fingerprint in each JSON file identifies the canonical mathematical pool. Neither result bounds the full A(32,12,15) problem.
+
+## Public GitHub replay (14 December 2026)
+
+| Snapshot | GitHub Actions |
+| --- | --- |
+| Launch (`5903b94`) | [Passed: offline tests, both replays and both shipped-certificate checks](https://github.com/zuhair13/house-of-ai-repro/actions/runs/49264937812) |
+| Contribution intake (`66bb4dd`) | [Passed: offline tests, both replays and both shipped-certificate checks](https://github.com/zuhair13/house-of-ai-repro/actions/runs/49269911550) |
+
+The contribution-intake update changed documentation and templates, not the verifier or certificate files. These runs verify the results within the finite scopes above; they do not establish a global bound or a new record. When citing a result, include the exact Git commit and indicate which pool the result applies to.
