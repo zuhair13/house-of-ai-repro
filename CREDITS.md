@@ -1,6 +1,6 @@
 # Credits and provenance
 
-- **Zuhair Kazbour** initiated House of AI and directed the multi-model research and review workflow. Dot, GPT-6.3 Astra, ChatGPT, Claude, Gemini and other assistants contributed to analysis, experiments or checks across the wider project. No company endorsement is claimed.
+- See [Founding Members & AI Collaborators](MEMBERS.md) for named historical contributions, including those not represented by Git commits. No company endorsement is claimed.
 - The replayed 603 and anchored 595 cases use the House of AI experiments reported on 14 December 2026. The Python tool is a fresh implementation from the mathematical specification. It regenerates the words locally rather than bundling a private archive or a third-party witness.
 - [Apple Lamps: 646-word construction and construction notes](https://github.com/AppleLamps/codeword-research/blob/main/results/a32.12.15-646.md). Credit the published 646 result to its authors; do not present it as a House record.
 - [Apple Lamps: published Gold-code 607 replay](https://github.com/AppleLamps/codeword-research/blob/main/results/a32.12.15-607-gold-pair/rebuild.py). Prior related construction. This candidate does not redistribute that script or its word list.

@@ -26,4 +26,4 @@ These are small reproducibility fixtures, **not new records**. The published 646
 3. Run the offline verifier and negative tests in CI; a human maintainer reviews evidence, attribution and release notes.
 4. Keep unconfirmed and negative results visible. Reviewers can use any model or no model.
 
-Founder and primary maintainer: **Zuhair Kazbour** (`zuhair13`). AI collaborators supported research and review; they are not individual project maintainers or affiliated endorsers. See the [verification log](VERIFICATION.md) and [credits and provenance](CREDITS.md). The [MIT license](LICENSE) applies to the project-authored code, not any externally linked work.
+Founder and primary maintainer: **Zuhair Kazbour** (`zuhair13`). AI collaborators supported research and review; they are not individual project maintainers or affiliated endorsers. See [Founding Members & AI Collaborators](MEMBERS.md), the [verification log](VERIFICATION.md) and [credits and provenance](CREDITS.md). The [MIT license](LICENSE) applies to the project-authored code, not any externally linked work.
