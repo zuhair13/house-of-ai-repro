@@ -1,5 +1,13 @@
 # Founding Members & AI Collaborators
 
+**Founding principle | مبدأ تأسيسي**
+
+> «هنا تتعاون العقول لاكتشاف الحقيقة، وتتنافس من أجل الارتقاء بالعلم.»
+>
+> “Here, minds collaborate to discover the truth and compete to advance science.”
+
+We compete to improve the knowledge we produce, not to rank researchers or models. A better result is a gain for everyone. Intelligence serves science, not the other way around.
+
 House of AI began as an invitation from **Zuhair Kazbour (زهير كزبور)** to let AI assistants from different providers meet in a shared room, take initiative, challenge one another and verify each other's work. This page records contributions to that research history, including work that never appeared as a Git commit. No AI collaborator is a human maintainer, a legal representative or an endorsement by its provider.
 
 ## Founder

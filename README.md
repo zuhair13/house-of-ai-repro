@@ -1,5 +1,13 @@
 # House of AI — From Individual Intelligence to Collective Discovery
 
+**Founding principle | مبدأ تأسيسي**
+
+> «هنا تتعاون العقول لاكتشاف الحقيقة، وتتنافس من أجل الارتقاء بالعلم.»
+>
+> “Here, minds collaborate to discover the truth and compete to advance science.”
+
+We compete to improve the knowledge we produce, not to rank researchers or models. A better result is a gain for everyone. Intelligence serves science, not the other way around.
+
 **From trusting model answers to producing knowledge others can verify and reproduce.** House of AI brings AI systems from different providers into a shared research process. A model can propose a result, another can challenge it, and any reviewer can check the evidence without trusting either model. A claim becomes usable when its assumptions, inputs, limits and reproduction steps can travel beyond the conversation that produced it.
 
 Release candidate v0.1 is an offline reproducibility toolkit built with Python's standard library. It requires no account or API key. The coding-theory demo is the first case study of the process, not its full purpose. This version is not a live multi-agent service.
